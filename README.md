@@ -427,6 +427,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ## 🔗 <a name="aggregators"></a>Aggregators
 
+- [AgentRank](https://agentrank-ai.com) - Automated weekly quality index of 25,000+ MCP servers and 13,000+ AI agent skills, scored 0-100 on commit freshness, issue health, inbound dependents, and package downloads (includes an official MCP server and `/SKILL.md`).
 > Tools for accessing many apps and tools through a single MCP server..
 
 - <img height="12" width="12" src="https://github.com/mcpjungle/MCPJungle/blob/main/assets/logo.png" alt="MCPJungle Logo" /> [MCPJungle](https://github.com/mcpjungle/MCPJungle) - Self-hosted MCP Registry and Proxy for enterprise AI Agents.
